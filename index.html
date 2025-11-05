@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Sekolah - SMP Negeri 2 Gentuma Raya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>SMP Negeri 2 Gentuma Raya</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#visi-misi">Visi & Misi</a></li>
+                <li><a href="#guru">Guru & Staf</a></li>
+                <li><a href="#galeri">Galeri</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Beranda -->
+    <section id="home" class="section">
+        <h2>Selamat Datang di Website Resmi SMP Negeri 2 Gentuma Raya</h2>
+        <p>Kami berkomitmen memberikan pendidikan berkualitas, berkarakter, dan berdaya saing.</p>
+    </section>
+
+    <!-- Visi Misi -->
+    <section id="visi-misi" class="section">
+        <h2>Visi & Misi</h2>
+        <h3>Visi:</h3>
+        <p>“Menjadi sekolah unggulan yang berkarakter, berprestasi, dan berwawasan lingkungan.”</p>
+
+        <h3>Misi:</h3>
+        <ul>
+            <li>Meningkatkan mutu pendidikan dan kedisiplinan siswa.</li>
+            <li>Mengembangkan potensi siswa dalam bidang akademik dan non-akademik.</li>
+            <li>Membentuk siswa yang berakhlak mulia dan peduli lingkungan.</li>
+        </ul>
+    </section>
+
+    <!-- Daftar Guru -->
+    <section id="guru" class="section">
+        <h2>Daftar Guru & Staf</h2>
+        <div class="guru-container">
+            <div class="guru-card">
+                <img src="guru1.jpg" alt="Guru 1">
+                <h3>Drs. Ahmad Sulaiman</h3>
+                <p>Kepala Sekolah</p>
+            </div>
+            <div class="guru-card">
+                <img src="guru2.jpg" alt="Guru 2">
+                <h3>Sri Lestari, S.Pd</h3>
+                <p>Guru Matematika</p>
+            </div>
+            <div class="guru-card">
+                <img src="guru3.jpg" alt="Guru 3">
+                <h3>Yusuf Rahman, S.Pd</h3>
+                <p>Guru IPA</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri -->
+    <section id="galeri" class="section">
+        <h2>Galeri Kegiatan</h2>
+        <div class="galeri-container">
+            <img src="kegiatan1.jpg" alt="Kegiatan 1" onclick="tampilGambar(this)">
+            <img src="kegiatan2.jpg" alt="Kegiatan 2" onclick="tampilGambar(this)">
+            <img src="kegiatan3.jpg" alt="Kegiatan 3" onclick="tampilGambar(this)">
+        </div>
+        <div id="popup" class="popup" onclick="tutupGambar()">
+            <img id="popupImg" src="">
+        </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak" class="section">
+        <h2>Kontak Sekolah</h2>
+        <form id="contactForm" onsubmit="return validasiForm()">
+            <label for="nama">Nama:</label>
+            <input type="text" id="nama" name="nama" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="pesan">Pesan:</label>
+            <textarea id="pesan" name="pesan" required></textarea>
+
+            <button type="submit">Kirim</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 SMP Negeri 2 Gentuma Raya. Semua Hak Dilindungi.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
